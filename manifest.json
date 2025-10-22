@@ -1,0 +1,17 @@
+{
+  "domain": "device_bridge",
+  "name": "Device Bridge",
+  "version": "1.0.0",
+  "documentation": "https://github.com/device-bridge/integration",
+  "dependencies": [],
+  "requirements": [
+    "qrcode[pil]>=7.3.1",
+    "aiohttp-cors>=0.7.0"
+  ],
+  "codeowners": [
+    "@device-bridge"
+  ],
+  "iot_class": "local_polling",
+  "config_flow": true,
+  "integration_type": "hub"
+}

@@ -1,0 +1,11 @@
+generate_qr_code:
+  name: Generate QR Code
+  description: Generate a QR code for third-party app access
+  fields:
+    client_name:
+      name: Client Name
+      description: Name of the client application
+      required: false
+      default: "mobile_app"
+      selector:
+        text:
